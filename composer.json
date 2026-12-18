@@ -1,0 +1,46 @@
+{
+    "name": "lbcdev/laravel-slot-booking",
+    "description": "Huecos reservables, capacidad y reservas para recursos Eloquent (pistas, salas…), sobre lbcdev/schedule-core.",
+    "keywords": ["laravel", "eloquent", "booking", "slots", "schedule", "lbcdev"],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        { "name": "LBCDev", "homepage": "https://github.com/LBCDev-Libs" }
+    ],
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/LBCDev-Libs/schedule-core" }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^12.0 || ^13.0",
+        "illuminate/database": "^12.0 || ^13.0",
+        "illuminate/support": "^12.0 || ^13.0",
+        "lbcdev/schedule-core": "^0.1"
+    },
+    "suggest": {
+        "lbcdev/laravel-opening-hours": "Persist weekly schedules and date exceptions with Eloquent."
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LBCDev\\SlotBooking\\": "src/",
+            "LBCDev\\SlotBooking\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": { "LBCDev\\SlotBooking\\Tests\\": "tests/" }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["LBCDev\\SlotBooking\\SlotBookingServiceProvider"]
+        }
+    },
+    "scripts": { "test": "phpunit", "lint": "pint --test" },
+    "config": { "sort-packages": true },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
