@@ -8,14 +8,12 @@ Capa de reservas Eloquent de la suite de horarios de LBCDev. Sirve para alquilar
 
 ## Instalación
 
-Cuando esté publicado, ejecuta en tu aplicación
+Ejecuta en tu aplicación
 
 ```bash
 composer require lbcdev/laravel-slot-booking
 php artisan migrate
 ```
-
-Si el núcleo aún no está en Packagist, registra el repositorio VCS `https://github.com/LBCDev-Libs/schedule-core` en el Composer de la aplicación. Composer solo consulta los repositorios del proyecto raíz.
 
 Laravel descubre el proveedor y carga la migración automáticamente. Para personalizar la instalación antes de migrar, publica los archivos que necesites.
 
